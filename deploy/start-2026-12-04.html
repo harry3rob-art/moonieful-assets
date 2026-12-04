@@ -1,0 +1,36 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Shantell+Sans:wght@500;700&display=swap');
+#start{--teal:#0E6B6B;--teal-dk:#0E2B2B;--accent:#1583B3;--aqua:#A6D7D5;--pale:#E7F3F1;--cream:#F6F1E7;--gold:#D4AF37;--on-teal:#BFE2E1;--ink:#243434;--ink-soft:#3A4A4A;--white:#FFFFFF}
+#start, #start *{box-sizing:border-box}
+#start{margin:0;font-family:Arimo,Arial,Helvetica,sans-serif;font-size:18px;line-height:1.6;color:var(--ink);background:var(--white)}
+#start h1,#start h2{font-family:'Shantell Sans',Arimo,Arial,sans-serif;color:var(--teal);line-height:1.2;margin:0 0 .5em}
+#start h1{font-size:clamp(30px,4vw,44px)}
+#start h2{font-size:clamp(24px,3vw,30px)}
+#start p{margin:0 0 1em}
+#start .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+#start .top{display:flex;align-items:center;gap:10px;padding:14px 24px;max-width:860px;margin:0 auto}
+#start .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+#start .brand img{width:30px;height:35px}
+#start .brand b{font-family:'Shantell Sans',Arimo,sans-serif;font-size:22px;color:var(--teal)}
+#start .brand small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+#start .hero{background:var(--pale);padding:56px 0 52px}
+#start .hero p{font-size:19px;max-width:680px}
+#start .lanes{list-style:none;margin:0;padding:48px 0 16px;display:grid;gap:22px}
+#start .lane{background:var(--white);border:1px solid var(--aqua);border-left:5px solid var(--gold);border-radius:12px;padding:26px 28px}
+#start .lane .line{font-size:20px;margin:0 0 18px}
+#start .lane .line b{color:var(--teal)}
+#start .btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:17px;line-height:1.25;background:var(--teal);color:var(--white)}
+#start .btn:hover{background:var(--teal-dk)}
+#start .btn:focus-visible,#start a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#start .btn .arr{margin-left:8px}
+#start .because{font-style:italic;color:var(--ink-soft);font-size:16px;margin:10px 0 0}
+#start .note{font-size:15px;color:var(--ink-soft);margin:4px 0 0}
+#start .fit{background:var(--cream);border-radius:14px;padding:30px 28px;margin:24px 0 64px}
+#start .fit h2+p{margin-bottom:18px}
+#start .foot{background:var(--teal-dk);color:var(--on-teal);font-size:14px;padding:26px 0;text-align:center}
+#start .foot a{color:var(--white)}
+@media (max-width:700px){#start .hero{padding:40px 0}#start .lane{padding:22px 20px}#start .lane .line{font-size:18px}#start .btn{display:block;text-align:center}}
+</style>
+<div id="start">
+<header class="top"><a class="brand" href="https://moonieful.com"><img src="https://www.moonieful.com/static/img/moonieful/moonieful-mark.webp" alt="" width="30" height="35"><span><b>Moonieful</b><small>Brand clarity studio</small></span></a></header><section class="hero"><div class="wrap"><h1>Pick the sentence that sounds like you, and I&#x27;ll show you where to start.</h1><p>Moonieful helps three kinds of people explain what makes them worth choosing. Each path below is built for one of them.</p></div></section><main class="wrap"><ul class="lanes"><li class="lane" id="established"><p class="line">If you run an established business and want strangers to understand what you do as quickly as your referrals do, <b>start with MoonieView.</b></p><a class="btn" href="https://clarity.moonieful.com/moonieview?utm_source=start&amp;utm_medium=path-page&amp;utm_content=established" onclick="if(window.gtag)gtag(&#x27;event&#x27;,&#x27;select_content&#x27;,{content_type:&#x27;path&#x27;,link_location:&#x27;established&#x27;})">I want strangers to understand my business<span class="arr" aria-hidden="true">&rarr;</span></a><p class="because">Because my referrals already know I&#x27;m worth it.</p><p class="note">A 90-minute session and a written plan for what to fix first.</p></li><li class="lane" id="founder"><p class="line">If you&#x27;re an idea-stage or early-stage founder and want a roadmap, a sales page and a funding plan in about two weeks, <b>start with Build. Brand. Prepare.</b></p><a class="btn" href="https://clarity.moonieful.com/build-brand-prepare?utm_source=start&amp;utm_medium=path-page&amp;utm_content=founder" onclick="if(window.gtag)gtag(&#x27;event&#x27;,&#x27;select_content&#x27;,{content_type:&#x27;path&#x27;,link_location:&#x27;founder&#x27;})">I want my two-week launch plan<span class="arr" aria-hidden="true">&rarr;</span></a><p class="because">Because I&#x27;d rather build it right the first time.</p></li><li class="lane" id="education"><p class="line">If you lead a college or entrepreneurship program and want your students to explain their business ideas clearly, <b>start with the education programs.</b></p><a class="btn" href="https://clarity.moonieful.com/education?utm_source=start&amp;utm_medium=path-page&amp;utm_content=education" onclick="if(window.gtag)gtag(&#x27;event&#x27;,&#x27;select_content&#x27;,{content_type:&#x27;path&#x27;,link_location:&#x27;education&#x27;})">I want my students pitching clearly<span class="arr" aria-hidden="true">&rarr;</span></a><p class="because">Because they deserve to be understood the first time.</p></li></ul><div class="fit"><h2>Not sure which one fits?</h2><p>Book a free 15-minute fit call and I&#x27;ll point you to the right path.</p><a class="btn" href="https://calendly.com/moonieful/moonieful-connection-call-clone?utm_source=start&amp;utm_medium=path-page&amp;utm_content=fit-call" onclick="if(window.gtag)gtag(&#x27;event&#x27;,&#x27;select_content&#x27;,{content_type:&#x27;path&#x27;,link_location:&#x27;fit-call&#x27;})">Book my free fit call<span class="arr" aria-hidden="true">&rarr;</span></a><p class="because">Because I&#x27;d rather ask than guess.</p><p class="note">You&#x27;ll pick a time on Miki&#x27;s calendar on the next screen.</p></div></main><footer class="foot">&copy; 2026 Moonieful Designs, LLC &middot; <a href="https://moonieful.com">moonieful.com</a></footer>
+</div>
